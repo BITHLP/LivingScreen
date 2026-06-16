@@ -88,9 +88,10 @@ afterwards.
 ## Citation
 
 ```bibtex
-@article{livingscreen2026,
-  title   = {Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms},
-  journal = {arXiv preprint arXiv:2606.04701},
-  year    = {2026}
+@article{yao2026benchmarking,
+  title={Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms},
+  author={Yao, Jiashu and Huang, Heyan and Wu, Daiqing and Chen, Wangke and Ai, Huaxi and Wen, Haoyu and Liu, Zeming and Guo, Yuhang},
+  journal={arXiv preprint arXiv:2606.04701},
+  year={2026}
 }
 ```
