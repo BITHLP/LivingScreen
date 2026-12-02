@@ -1,8 +1,8 @@
 # LivingScreen
 
-**Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms**
+The respository is for AAAI 2027 accepted paper **Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms**
 
-[📄 Paper](https://arxiv.org/abs/2606.04701) · [💻 Code & Data](https://github.com/BITHLP/LivingScreen) · **English** | [简体中文](README.zh-CN.md)
+[📄 Paper](https://arxiv.org/abs/2606.04701) · [💻 Code & Data](https://github.com/BITHLP/LivingScreen) · [简体中文](README.zh-CN.md)
 
 ---
 
